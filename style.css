@@ -172,6 +172,16 @@ nav {
   color: #222;
 }
 
+.volunteer-section h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #007bff;
+  display: block;
+  margin: 0.5rem auto 1rem;
+  border-radius: 4px;
+}
+
 form {
   display: flex;
   flex-direction: column;
@@ -247,6 +257,16 @@ select.invalid {
   border-radius: 12px;
   /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); */
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact-section h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #007bff;
+  display: block;
+  margin: 0.5rem auto 1rem;
+  border-radius: 4px;
 }
 
 .contact-section h2 {

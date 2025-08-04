@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donate Us - [NGO Name]</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <nav>
+      <h1 id="logo">Non-Profit<span>.Org</span></h1>
+      <div class="nav" id="navLinks">
+        <ul class="navitem">
+          <h1 id="logo">Non-Profit<span>.Org</span></h1>
+          <li><a href="../index.html" title="Go to homepage">Home</a></li>
+          <li>
+            <a href="../index.html" title="Join as a volunteer">Volunteer</a>
+          </li>
+          <li>
+            <a href="../index.html" title="Contact us for queries"
+              >Contact Us</a
+            >
+          </li>
+          <li>
+            <a href="../index.html" title="Learn more about us">About Us</a>
+          </li>
+          <!-- <li>
+            <a
+              href="./donate/donate.html"
+              class="donate"
+              title="Help us Financially"
+              >Donate</a
+            >
+          </li> -->
+        </ul>
+      </div>
+      <i id="ham" class="fa-solid fa-bars"></i>
+    </nav>
+    <header class="header">
+      <h1>Support Our Mission</h1>
+      <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Temporibus,
+        aspernatur.
+      </p>
+    </header>
+
+    <section class="donate-form-section">
+      <form id="donationForm" class="donate-form">
+        <h2>Make a Donation</h2>
+
+        <label for="donorName">Full Name</label>
+        <input
+          type="text"
+          id="donorName"
+          name="donorName"
+          required
+          placeholder="Enter your full name"
+        />
+
+        <label for="donorEmail">Email</label>
+        <input
+          type="email"
+          id="donorEmail"
+          name="donorEmail"
+          required
+          placeholder="you@example.com"
+        />
+
+        <label for="amount">Amount (INR)</label>
+        <input
+          type="number"
+          id="amount"
+          name="amount"
+          required
+          min="10"
+          placeholder="1000"
+        />
+
+        <label for="method">Payment Method</label>
+        <select id="method" name="method" required>
+          <option value="">--Select--</option>
+          <option value="upi">UPI</option>
+          <option value="bank">Bank Transfer</option>
+        </select>
+
+        <button type="submit">Donate Now</button>
+        <p id="donationStatus" class="status-msg"></p>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>© 2025 Non-profit.Org All Rights Reserved.</p>
+      <!-- <p>Registered NGO | PAN: AABCH1234F | 80G & 12A Certified</p> -->
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
